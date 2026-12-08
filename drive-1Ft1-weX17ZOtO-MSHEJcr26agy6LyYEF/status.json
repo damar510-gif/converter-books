@@ -36,8 +36,6 @@
   "review_kept": 0,
   "review_conflicts_new": 0,
   "review_seen": "",
-  "free_left": false,
-  "free_done": 0,
   "stages": {
     "done": 251,
     "unsure": 18
@@ -98,8 +96,8 @@
   },
   "book": "تهذيب روضة المحبين ونزهة المشتاقين - ابن القيم",
   "epub": "تهذيب روضة المحبين ونزهة المشتاقين - ابن القيم.epub",
-  "updated_at": "2026-12-07T08:06:39Z",
-  "quota_day": "2026-12-07",
-  "run_id": 47776974381,
-  "run_number": 605
+  "updated_at": "2026-12-08T08:07:32Z",
+  "quota_day": "2026-12-08",
+  "run_id": 48016032100,
+  "run_number": 606
 }

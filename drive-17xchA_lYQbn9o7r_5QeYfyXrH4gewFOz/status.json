@@ -178,8 +178,6 @@
  "review_kept": 0,
  "review_conflicts_new": 0,
  "review_seen": "",
- "free_left": false,
- "free_done": 0,
  "stages": {
   "done": 218,
   "unsure": 161
@@ -191,8 +189,8 @@
  },
  "book": "تهذيب طريق الهجرتين وباب السعادتين - ابن القيم",
  "epub": "تهذيب طريق الهجرتين وباب السعادتين - ابن القيم.epub",
- "updated_at": "2026-12-07T08:06:49Z",
- "quota_day": "2026-12-07",
- "run_id": 47776974381,
- "run_number": 605
+ "updated_at": "2026-12-08T08:07:42Z",
+ "quota_day": "2026-12-08",
+ "run_id": 48016032100,
+ "run_number": 606
 }
